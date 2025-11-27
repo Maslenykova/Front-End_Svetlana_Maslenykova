@@ -1,0 +1,28 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  color: white;
+
+  &__logo {
+    font-size: 16px;
+    margin-left: 30px;
+  }
+
+  &__list {
+    display: flex;
+    margin-right: 25px;
+
+    &_item {
+      color: white;
+      text-decoration: none;
+      margin-right: 10px;
+      cursor: pointer;
+
+      &:hover {
+        color: yellow;
+      }
+    }
+  }
+}

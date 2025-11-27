@@ -1,0 +1,67 @@
+.order {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(to right, rgba(165, 42, 42, 0.294), #0f0c09);
+  padding-bottom: 20px;
+
+  &__conteiner {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+  }
+
+  &__title {
+    font-size: 25px;
+    font-weight: 300;
+  }
+
+  &__text {
+    font-size: 14px;
+    padding-bottom: 40px;
+  }
+  &__form {
+    display: flex;
+    margin: auto;
+  }
+
+  &__img {
+    padding: 0px;
+    margin-top: 0;
+    margin-left: 20px;
+
+    &_text {
+      margin: 0;
+      padding-bottom: 10px;
+    }
+  }
+
+  &__propose {
+    width: 550px;
+    height: 170px;
+    border-radius: 15px;
+    margin-top: 10px;
+  }
+  &__btn {
+    width: 180px;
+    height: 50px;
+    background-color: #ff0000;
+    color: #ffffff;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+
+    &:hover {
+      background-color: #ea5b5b;
+    }
+  }
+}
+
+label {
+  margin-bottom: 5px;
+}
+
+#my_input {
+  padding: 10px;
+  border: 1px solid #ccc;
+}

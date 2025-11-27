@@ -1,0 +1,22 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  &__info {
+    margin-left: 25px;
+    font-size: 14px;
+  }
+}
+
+.social-links__item {
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 15px;
+  cursor: pointer;
+  font-size: 14px;
+
+  &:hover {
+    color: #935454;
+  }
+}

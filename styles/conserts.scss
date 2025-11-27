@@ -1,0 +1,45 @@
+.concerts {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 40px;
+
+  &__form {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 900px;
+    text-align: center;
+    color: white;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  &__btn {
+    padding: 8px 14px;
+    background: #ff2950;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    cursor: pointer;
+
+    &:hover {
+      background: #ff4d6d;
+    }
+  }
+}
+.concerts__title {
+  background-color: #1f2433;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 15px;
+  text-align: center;
+}
+
+.concerts__form td {
+  padding: 10px;
+  border-bottom: 1px solid #1f2433;
+  width: 180px;
+  height: 25px;
+}

@@ -1,0 +1,26 @@
+.history {
+  display: flex;
+  background-color: rgb(22, 22, 22);
+
+  &__conteiner {
+    margin: auto;
+    width: 900px;
+  }
+
+  &__title {
+    margin-left: 45px;
+  }
+
+  &__text {
+    margin-left: 25px;
+    margin-right: 25px;
+    line-height: 1.6;
+  }
+
+  &__img {
+    width: 400px;
+    height: auto;
+    float: right;
+    margin: 10px 25px 15px 25px;
+  }
+}

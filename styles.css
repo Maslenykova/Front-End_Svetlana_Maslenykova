@@ -1,0 +1,196 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  color: white; }
+  .header__logo {
+    font-size: 16px;
+    margin-left: 30px; }
+  .header__list {
+    display: flex;
+    margin-right: 25px; }
+    .header__list_item {
+      color: white;
+      text-decoration: none;
+      margin-right: 10px;
+      cursor: pointer; }
+      .header__list_item:hover {
+        color: yellow; }
+
+.about {
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+  background-image: url("img/Versailles_001.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 400px; }
+  .about__conteiner {
+    margin: auto;
+    width: 900px; }
+  .about__text {
+    font-size: 18px; }
+  .about__button {
+    width: 180px;
+    height: 50px;
+    background-color: #ffff00;
+    color: black;
+    border-radius: 10px;
+    cursor: pointer; }
+    .about__button:hover {
+      background-color: #b9b929; }
+
+.concerts {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 40px; }
+  .concerts__form {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 900px;
+    text-align: center;
+    color: white;
+    border-radius: 12px;
+    overflow: hidden; }
+  .concerts__btn {
+    padding: 8px 14px;
+    background: #ff2950;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    cursor: pointer; }
+    .concerts__btn:hover {
+      background: #ff4d6d; }
+
+.concerts__title {
+  background-color: #1f2433;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 15px;
+  text-align: center; }
+
+.concerts__form td {
+  padding: 10px;
+  border-bottom: 1px solid #1f2433;
+  width: 180px;
+  height: 25px; }
+
+.members {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px; }
+  .members__img {
+    width: 200px;
+    height: 200px;
+    padding: 10px;
+    border-radius: 15px; }
+
+.conteiner {
+  display: flex; }
+  .conteiner__item {
+    border-radius: 15px; }
+
+.history {
+  display: flex;
+  background-color: #161616; }
+  .history__conteiner {
+    margin: auto;
+    width: 900px; }
+  .history__title {
+    margin-left: 45px; }
+  .history__text {
+    margin-left: 25px;
+    margin-right: 25px;
+    line-height: 1.6; }
+  .history__img {
+    width: 400px;
+    height: auto;
+    float: right;
+    margin: 10px 25px 15px 25px; }
+
+.order {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(to right, rgba(165, 42, 42, 0.294), #0f0c09);
+  padding-bottom: 20px; }
+  .order__conteiner {
+    display: flex;
+    flex-direction: column;
+    margin: 0; }
+  .order__title {
+    font-size: 25px;
+    font-weight: 300; }
+  .order__text {
+    font-size: 14px;
+    padding-bottom: 40px; }
+  .order__form {
+    display: flex;
+    margin: auto; }
+  .order__img {
+    padding: 0px;
+    margin-top: 0;
+    margin-left: 20px; }
+    .order__img_text {
+      margin: 0;
+      padding-bottom: 10px; }
+  .order__propose {
+    width: 550px;
+    height: 170px;
+    border-radius: 15px;
+    margin-top: 10px; }
+  .order__btn {
+    width: 180px;
+    height: 50px;
+    background-color: #ff0000;
+    color: #ffffff;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px; }
+    .order__btn:hover {
+      background-color: #ea5b5b; }
+
+label {
+  margin-bottom: 5px; }
+
+#my_input {
+  padding: 10px;
+  border: 1px solid #ccc; }
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; }
+  .footer__info {
+    margin-left: 25px;
+    font-size: 14px; }
+
+.social-links__item {
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 15px;
+  cursor: pointer;
+  font-size: 14px; }
+  .social-links__item:hover {
+    color: #935454; }
+
+.page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background-color: black;
+  color: white;
+  font-size: 18px; }
+
+.main {
+  display: flex;
+  flex-direction: column; }
+
+/*# sourceMappingURL=styles.css.map */

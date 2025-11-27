@@ -1,0 +1,22 @@
+@import "header.scss";
+@import "about.scss";
+@import "conserts.scss";
+@import "members.scss";
+@import "history.scss";
+@import "order.scss";
+@import "footer.scss";
+
+.page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background-color: black;
+  color: white;
+  font-size: 18px;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+}
